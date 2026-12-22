@@ -1,0 +1,36 @@
+/**
+ * @name Eva
+ * @author iLLusive Studio
+ * @version 18.7.0
+ * @description its yiruma from one piece anime
+ * @authorId 879393496627306587
+ */
+
+:root {
+    --background: url('https://raw.githubusercontent.com/illusivecodex/Discord-Theme/main/background/Neon%20Genesis%20Evangelion.jpeg');
+    --activetext-colour: #ACDD12;
+    --primary1-colour: #FCB910;
+    --primary2-colour: rgba(252,185,16,0.5);
+    --primary3-colour: #59187C;
+    --primary4-colour: rgba(89,24,124,0.65);
+    --secondary1-colour: #531B72;
+    --secondary2-colour: #561A77;
+    --secondary3-colour: #59187C;
+    --secondary4-colour: #59187C;
+    --text-normal: #ACDD12;
+    --text-muted: #FAC736;
+    --text-link: #FFFFF8;
+}
+
+#app-mount {
+    background: transparent;
+    background-position: center; background-size: cover;
+}
+    #app-mount::before {
+        content: "";
+        position: fixed; inset: 0;
+        background: var(--background);
+        background-position: center; background-size: cover;
+        opacity: 0.2; filter: blur(0px);
+        transform: scale(1.05); pointer-events: none; z-index: -1;
+    }
